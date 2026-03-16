@@ -33,7 +33,7 @@ The dashboard tracks important operational metrics:
 
 * **Total Complaints:** 62,516
 * **Timely Response Rate:** 93.77%
-* **Average Response Time:** 1.22 days
+* **Average Respond Time:** 1.22 days
 * **In-Progress Complaints:** 2.39%
 * **Consumer Relief Rate:** 31.94%
 
@@ -44,10 +44,10 @@ The dashboard tracks important operational metrics:
 The dashboard includes multiple interactive visualizations:
 
 * Monthly complaint trend
-* Complaints by financial product
+* Complaints by product
 * Top complaint issues
 * Complaint distribution by channel
-* Top states by complaint volume
+* Top states by complaints 
 * Product vs issue relationship
 * Timely response distribution
 * Complaint resolution types
@@ -135,6 +135,7 @@ Only a small portion involve **monetary or non-monetary relief**, suggesting tha
 
 * Microsoft Excel
 * Data Cleaning & Transformation
+* Power Query Editor
 * Pivot Tables
 * Pivot Charts
 * Excel Slicers
@@ -142,13 +143,6 @@ Only a small portion involve **monetary or non-monetary relief**, suggesting tha
 * Interactive Dashboard Design
 
 ---
-
-## Dashboard Preview
-
-![Dashboard Preview](dashboard.png)
-
----
-
 ## Project Objective
 
 The goal of this project is to demonstrate how **Excel can be used as a powerful data analysis and visualization tool** to transform raw financial complaint data into meaningful insights that help understand customer issues and operational performance.
