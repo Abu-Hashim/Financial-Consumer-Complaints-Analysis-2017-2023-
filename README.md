@@ -151,6 +151,6 @@ The goal of this project is to demonstrate how **Excel can be used as a powerful
 
 ## Author
 
-**Khan Abu Hashim Mohammad Farooque**
+**Khan Abu Hashim**
 
 Aspiring Data Analyst focused on data analysis, dashboard development, and transforming data into business insights.
